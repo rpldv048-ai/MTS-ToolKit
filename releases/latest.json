@@ -1,9 +1,9 @@
 {
-  "version": "1.0.4",
-  "notes": "skins load correctly",
+  "version": "1.0.5",
+  "notes": "Folder build so setup runs everywhere + Apollo Hoodie",
   "date": "2026-12-08",
-  "url": "https://github.com/rpldv048-ai/MTS-ToolKit/raw/main/releases/MTS-1.0.4.exe",
-  "sha256": "97e4cc659d749df345f9db0e2d9c7e59621996fd3225331cd13a0cd84e86c9d8",
-  "size": 74229496,
-  "setup": "https://github.com/rpldv048-ai/MTS-ToolKit/raw/main/releases/MTS-Setup.exe"
+  "url": "https://github.com/rpldv048-ai/MTS-ToolKit/raw/main/releases/MTS-1.0.5.zip",
+  "sha256": "47cd56c1ada13167ac8bbd2b8e0bb459e601e4a868bca851ab00543c702e7817",
+  "size": 86851191,
+  "setup": "https://github.com/rpldv048-ai/MTS-ToolKit/raw/main/releases/MTS-Setup.zip"
 }
