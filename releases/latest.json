@@ -1,12 +1,12 @@
 {
-  "version": "1.0.6",
-  "notes": "Auto-update: MTS now updates itself",
+  "version": "1.0.7",
+  "notes": "version check below name",
   "date": "2026-12-16",
-  "exe": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.0.6/MTS.exe",
-  "exe_sha256": "7125738c09f791ba22ea68263babfae6d699fe21ebb330b77950e4866e5ac512",
-  "url": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.0.6/MTS-1.0.6.zip",
-  "sha256": "76757558fd817369b6007307d4a0114bdf5c9c9bf7688edf54b4f9ed9927e756",
-  "size": 36906841,
-  "setup": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.0.6/MTS-Setup.exe",
-  "portable": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.0.6/MTS.exe"
+  "exe": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.0.7/MTS.exe",
+  "exe_sha256": "a58798b7139de7f4e490b023ca0f69bdd32b4f074aa870f3614a8a18f9bfc4fa",
+  "url": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.0.7/MTS-1.0.7.zip",
+  "sha256": "c57fb18782c505add9df145bf3820aaf2a2c91fb5d6e0f0dc27c4705d2b78ece",
+  "size": 36906971,
+  "setup": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.0.7/MTS-Setup.exe",
+  "portable": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.0.7/MTS.exe"
 }
