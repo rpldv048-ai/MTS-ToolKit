@@ -1,12 +1,12 @@
 {
-  "version": "1.0.7",
-  "notes": "version check below name",
+  "version": "1.0.8",
+  "notes": "anti virus false triggers",
   "date": "2026-12-16",
-  "exe": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.0.7/MTS.exe",
-  "exe_sha256": "a58798b7139de7f4e490b023ca0f69bdd32b4f074aa870f3614a8a18f9bfc4fa",
-  "url": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.0.7/MTS-1.0.7.zip",
-  "sha256": "c57fb18782c505add9df145bf3820aaf2a2c91fb5d6e0f0dc27c4705d2b78ece",
-  "size": 36906971,
-  "setup": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.0.7/MTS-Setup.exe",
-  "portable": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.0.7/MTS.exe"
+  "exe": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.0.8/MTS.exe",
+  "exe_sha256": "a0d9fcaf653efb49b767dc63cf6588bbb1ba7fe7fe8651ef3327656fa129d071",
+  "url": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.0.8/MTS-1.0.8.zip",
+  "sha256": "b2bce823541e395d56eb44a5df6cc1479213bc160608851a75cc040816f46468",
+  "size": 36902101,
+  "setup": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.0.8/MTS-Setup.exe",
+  "portable": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.0.8/MTS.exe"
 }
