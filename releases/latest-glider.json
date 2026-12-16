@@ -1,0 +1,8 @@
+{
+  "version": "1.2.0",
+  "notes": "MTS is free now: just log in with Discord, no key needed. New setup window where you pick the install folder. Auto Flak can leave your inventory open. Owner keys go in the menu under your name, top right.",
+  "date": "2026-12-17",
+  "exe": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.2.0/MTS-Glider.exe",
+  "exe_sha256": "a791d575afe0b1b6c29d7d370fc0edae144968c90567a81fa7ad9eb79a0c774d",
+  "setup": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.2.0/MTS-Glider-Setup.exe"
+}
