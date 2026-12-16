@@ -1,12 +1,12 @@
 {
-  "version": "1.0.9",
-  "notes": "New S4lty Hoodie for the flak chestpiece, and sweater skins now fit male and female characters properly",
+  "version": "1.1.0",
+  "notes": "Take All: new Spam open, opens bag after bag and takes everything. Auto Flak is out of beta.",
   "date": "2026-12-16",
-  "exe": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.0.9/MTS.exe",
-  "exe_sha256": "774c8310ad254fc63e38d091e0ebc39617ec1db7ab4c77f0643e74a055fd50b4",
-  "url": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.0.9/MTS-1.0.9.zip",
-  "sha256": "90f1653d131d1b470ebc2d9bca68e34d24e2b346126a831f1e7de8906135f467",
-  "size": 37596903,
-  "setup": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.0.9/MTS-Setup.exe",
-  "portable": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.0.9/MTS.exe"
+  "exe": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.1.0/MTS.exe",
+  "exe_sha256": "dc2169cf7208615982ad37bc3e3d99d76aae91269eb685502dd314454e26ab91",
+  "url": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.1.0/MTS-1.1.0.zip",
+  "sha256": "b9003819fa99a391ec3d3dab8e55c384f66d9420c8ab777d0e946271d187ea96",
+  "size": 37603483,
+  "setup": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.1.0/MTS-Setup.exe",
+  "portable": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.1.0/MTS.exe"
 }
