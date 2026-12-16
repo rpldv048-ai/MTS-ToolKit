@@ -1,9 +1,12 @@
 {
-  "version": "1.0.5",
-  "notes": "Folder build so setup runs everywhere + Apollo Hoodie",
-  "date": "2026-12-08",
-  "url": "https://github.com/rpldv048-ai/MTS-ToolKit/raw/main/releases/MTS-1.0.5.zip",
-  "sha256": "47cd56c1ada13167ac8bbd2b8e0bb459e601e4a868bca851ab00543c702e7817",
-  "size": 86851191,
-  "setup": "https://github.com/rpldv048-ai/MTS-ToolKit/raw/main/releases/MTS-Setup.zip"
+  "version": "1.0.6",
+  "notes": "Auto-update: MTS now updates itself",
+  "date": "2026-12-16",
+  "exe": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.0.6/MTS.exe",
+  "exe_sha256": "7125738c09f791ba22ea68263babfae6d699fe21ebb330b77950e4866e5ac512",
+  "url": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.0.6/MTS-1.0.6.zip",
+  "sha256": "76757558fd817369b6007307d4a0114bdf5c9c9bf7688edf54b4f9ed9927e756",
+  "size": 36906841,
+  "setup": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.0.6/MTS-Setup.exe",
+  "portable": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.0.6/MTS.exe"
 }

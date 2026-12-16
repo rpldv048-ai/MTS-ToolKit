@@ -1,9 +1,11 @@
-# MTS ToolKit
+﻿# MTS ToolKit
 
-**[Download the installer (MTS-Setup.exe)](https://github.com/rpldv048-ai/MTS-ToolKit/raw/main/releases/MTS-Setup.exe)**
+[Download the installer (MTS-Setup.exe)](https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.0.6/MTS-Setup.exe)
 
-Run it once: MTS installs itself, adds a desktop shortcut and opens. After that the app updates itself.
+Run **MTS-Setup.exe**: MTS installs itself, adds a desktop shortcut and opens. After that the app updates itself.
 
-Current version: **1.0.4**
+[Portable version (MTS.exe)](https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.0.6/MTS.exe) - just run it, nothing is installed.
 
-What's new: skins load correctly
+Current version: **1.0.6**
+
+What's new: Auto-update: MTS now updates itself
