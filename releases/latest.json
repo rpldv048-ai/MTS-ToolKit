@@ -1,12 +1,12 @@
 {
-  "version": "1.1.0",
-  "notes": "Take All: new Spam open, opens bag after bag and takes everything. Auto Flak is out of beta.",
+  "version": "1.1.1",
+  "notes": "Fixed: a page could stay empty after opening a tool or going back, until you switched tabs.",
   "date": "2026-12-16",
-  "exe": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.1.0/MTS.exe",
-  "exe_sha256": "dc2169cf7208615982ad37bc3e3d99d76aae91269eb685502dd314454e26ab91",
-  "url": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.1.0/MTS-1.1.0.zip",
-  "sha256": "b9003819fa99a391ec3d3dab8e55c384f66d9420c8ab777d0e946271d187ea96",
-  "size": 37603483,
-  "setup": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.1.0/MTS-Setup.exe",
-  "portable": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.1.0/MTS.exe"
+  "exe": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.1.1/MTS.exe",
+  "exe_sha256": "e6032c1390618d28bf3f6db57deac4b1bcee23ae271afbcd9bd27bce35539562",
+  "url": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.1.1/MTS-1.1.1.zip",
+  "sha256": "5d8239b45e4014752246d2f2596242699c71926414af1f1abf633c96d4930593",
+  "size": 37604449,
+  "setup": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.1.1/MTS-Setup.exe",
+  "portable": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.1.1/MTS.exe"
 }
