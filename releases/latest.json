@@ -1,12 +1,12 @@
 {
-  "version": "1.2.0",
-  "notes": "MTS is free now: just log in with Discord, no key needed. New setup window where you pick the install folder. Auto Flak can leave your inventory open. Owner keys go in the menu under your name, top right.",
-  "date": "2026-12-17",
-  "exe": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.2.0/MTS.exe",
-  "exe_sha256": "a170f89f1600dd8333e096b95f002a201d8573fe1a2badbacbc06e767a6cb44a",
-  "url": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.2.0/MTS-1.2.0.zip",
-  "sha256": "ea37f2837f9e5152d7a6be3a974535f2a9df4d96302fda49451b1c8d5c8f6d40",
-  "size": 37106654,
-  "setup": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.2.0/MTS-Setup.exe",
-  "portable": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.2.0/MTS.exe"
+  "version": "1.1.2",
+  "notes": "New skin: Apollo Gold Hoodie. Fixed: a hoodie's back logo could go missing in the skin preview.",
+  "date": "2026-12-22",
+  "exe": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.1.2/MTS.exe",
+  "exe_sha256": "f3c5849a990d7b96c46df734e2db894b1947b293eef86292aee050e4c4fd1e91",
+  "url": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.1.2/MTS-1.1.2.zip",
+  "sha256": "4ecaf1cb45c94d8ba399c03e2c5bef7ee7bd3cfb7063a01becaa654e1d151cfc",
+  "size": 37943165,
+  "setup": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.1.2/MTS-Setup.exe",
+  "portable": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.1.2/MTS.exe"
 }
