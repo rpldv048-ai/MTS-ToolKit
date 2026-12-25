@@ -1,12 +1,12 @@
 {
-  "version": "1.1.2",
+  "version": "1.2.1",
   "notes": "New skin: Apollo Gold Hoodie. Fixed: a hoodie's back logo could go missing in the skin preview.",
-  "date": "2026-12-22",
-  "exe": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.1.2/MTS.exe",
-  "exe_sha256": "f3c5849a990d7b96c46df734e2db894b1947b293eef86292aee050e4c4fd1e91",
-  "url": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.1.2/MTS-1.1.2.zip",
-  "sha256": "4ecaf1cb45c94d8ba399c03e2c5bef7ee7bd3cfb7063a01becaa654e1d151cfc",
-  "size": 37943165,
-  "setup": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.1.2/MTS-Setup.exe",
-  "portable": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.1.2/MTS.exe"
+  "date": "2026-12-25",
+  "exe": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.2.1/MTS.exe",
+  "exe_sha256": "a99efaeba0bbab9d92b905c643ffb6283a6b117925af0733219217630ab03180",
+  "url": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.2.1/MTS-1.2.1.zip",
+  "sha256": "4bf58894fbcb2f87f9f3b098ff98d61debc409ee65c285a92deb751f88c05f40",
+  "size": 37941437,
+  "setup": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.2.1/MTS-Setup.exe",
+  "portable": "https://github.com/rpldv048-ai/MTS-ToolKit/releases/download/v1.2.1/MTS.exe"
 }
